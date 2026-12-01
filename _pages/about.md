@@ -7,5 +7,5 @@ redirect_from:
   - /about.html
 ---
 
-I am an Ecnomics PhD student at the University of Pennsylvania. My research utilizes methods from Empirical IO to study issues in Urban Economics and Housing. 
----
+I am an Economics PhD student at the University of Pennsylvania. My research uses methods from Empirical IO to study topics in Urban Economics and Housing. 
+
